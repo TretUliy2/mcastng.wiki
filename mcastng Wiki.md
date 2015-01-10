@@ -1,8 +1,8 @@
 Sample config below: 
 
-`[global]`
+`[global]`<br>
 
-`basename = hub`
+`basename = hub`<br>
 `mifsrc = 192.168.22.33`
 `[servers]`
 `vlan9@239.125.10.3:1234	0.0.0.0:9100`
