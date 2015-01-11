@@ -7,10 +7,10 @@ Sample config below:
 `vlan9@239.125.10.3:1234	0.0.0.0:9100`<br>
 `239.125.10.10:1234 0.0.0.0:9102  # Will use mifsrc to determin where to send igmp join message`<br>
 
+***
 Tuning FreeBSD
 
 
-***
 net.inet.tcp.sendspace=2097152      # Initial send socket buffer size                                                                                                       
 net.inet.tcp.sendbuf_auto=0      # Enable automatic send buffer sizing                                                                                                      
 net.inet.tcp.sendbuf_inc=65536      # Incrementor step size of automatic send buffer                                                                                        
