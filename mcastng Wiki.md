@@ -10,7 +10,7 @@ Sample config below:
 ***
 Tuning FreeBSD
 
-
+/etc/sysctl.conf
 net.inet.tcp.sendspace=2097152      # Initial send socket buffer size                                                                                                       
 net.inet.tcp.sendbuf_auto=0      # Enable automatic send buffer sizing                                                                                                      
 net.inet.tcp.sendbuf_inc=65536      # Incrementor step size of automatic send buffer                                                                                        
